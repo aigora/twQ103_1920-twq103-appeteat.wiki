@@ -1,16 +1,19 @@
 **BIENVENIDO A APPETEAT**
 //insertar logo
 
-**1-DIAGRAMA DE FLUJO GENERAL**
+**A-DIAGRAMA DE FLUJO GENERAL**
 El diagrama de flujo muestra el funcionamiento general de nuestro programa.
 //insertar diagrama de flujo
 
-**2-MENÚ PRINCIPAL**
+**B-MENÚ PRINCIPAL**
 
 Una vez que el usuario halla iniciado sesión, le saldrán las 3 opciones que ofrece nuestra aplicación para que elija. 
 //foto opciones
-**3-FUNCIONAMIENTO**
-1-RECOGER
+
+**C-FUNCIONAMIENTO**
+Funcionamiento del programa según la opción elegida por el usuario.
+**1-RECOGER**
+
 Esta opción es para que el usuario recoja su pedido en el establecimiento.
 El usuario tendrá que elegir la zona deseada para recoger su pedido.
 //foto de elección zona
@@ -22,6 +25,27 @@ Por último pide la hora a la que desea recoger su pedido. Las horas se han pedi
 //foto de hora
 Al finalizar le llega un mensaje al usuario recordando la hora a la que tiene que estar.
 //foto mensaje
-2-RESERVAR
-3-LLEVAR
+
+
+**2-RESERVAR**
+
+En esta opción el usuario hace una reserva en uno de los restaurantes.
+Aparecen todos las opciones a elegir. Las opciones están guardadas en un fichero.
+//foto de todos los restaurantes
+Tras elegir el restaurante se pregunta la hora a la que desea hacer la reserva (a través de las funciones ya mencionadas en recoger).
+//foto hora
+Finalmente, se le pregunta al usuario si la hora introducida es correcta. Si lo es el programa se termina con un mensaje, si por el contrario es incorrecta, el usuario tendrá que volver a escribir la hora.
+//foto de cuando pregunta + foto de cuando esta bien + foto de cuando esta mal
+
+**3-LLEVAR**
+
+Esta opción ofrece al usuario el servicio de comida a domicilio.
+Se le ofrece al usuario la variedad de restaurantes que tiene la aplicación.
+//foto restaurantes
+A continuación aparecen los platos que tiene el establecimiento.
+//foto platos
+Para completar esta función del programa, se pregunta la hora a la que quiere que se lo lleven y los datos que se necesitan para la entrega (dirección, código postal...).
+//foto hora + foto cuando se pregunta por la direccion y todo
+Se confirma la dirección de entrega y aparece un mensaje recordando la hora a la que llegará aproximadamente.
+//foto confirmacion + recordatorio
 
