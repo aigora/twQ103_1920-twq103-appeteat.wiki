@@ -11,6 +11,9 @@ El diagrama de flujo muestra el funcionamiento general de nuestro programa.
 https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/_Diagrama%20de%20flujo%20Appeteat.jpeg
 
 **B-MENÚ PRINCIPAL**
+Lo primero que verá el usuario al entrar en nuestro programa es un banner con el nombre de la app el cual hemos añadido mediante una función. 
+
+`void banner()`
 
 El usuario necesitará iniciar sesión para entrar en la aplicación con un nombre de usuario y una contraseña. La contraseña se vuelve a pedir para confirmar que la ha escrito bien, si no coinciden se le volverá a pedir. 
 
@@ -40,7 +43,9 @@ Tras haber elegido el restaurante, saldrán en la pantalla los distintos platos 
 
 https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/4.%20Foto%20platos%20Restaurante%201.jpg
 
-Por último pide la hora a la que desea recoger su pedido. Las horas se han pedido a través de dos funciones una para declarar las horas y otra para los minutos. `int tiempo1(int h);int tiempo2(int min);`
+Por último pide la hora a la que desea recoger su pedido. Las horas se han pedido a través de dos funciones una para declarar las horas y otra para los minutos.
+
+ `int tiempo1(int h);int tiempo2(int min);`
 
 https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/5.%20Foto%20Hora.jpg
 
