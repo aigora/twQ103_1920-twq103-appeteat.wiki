@@ -80,3 +80,7 @@ Para completar esta función del programa, se pregunta la hora a la que quiere q
 Además, se confirma la dirección de entrega y aparece un mensaje recordando la hora a la que llegará aproximadamente.
 
 https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/9.%20Foto%20confirmacion%20direccion.jpg
+
+**D-FIN DEL PROGRAMA**
+
+Una vez el usuario halla completado el pedido o la reserva se finalizará en programa y aparecerá de nuevo el banner a través de la función `void banner()` .
