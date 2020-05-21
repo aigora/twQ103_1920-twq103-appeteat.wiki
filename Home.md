@@ -1,7 +1,9 @@
 **BIENVENIDO A APPETEAT**
-//insertar logo
+
+https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/logo.png
 
 **A-DIAGRAMA DE FLUJO GENERAL**
+
 El diagrama de flujo muestra el funcionamiento general de nuestro programa.
 //insertar diagrama de flujo
 
