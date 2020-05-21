@@ -9,7 +9,7 @@ El diagrama de flujo muestra el funcionamiento general de nuestro programa.
 
 Una vez que el usuario halla iniciado sesión, le saldrán las 3 opciones que ofrece nuestra aplicación para que elija. 
 
-//foto opciones
+https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/1.%20Foto%20opciones.jpg
 
 **C-FUNCIONAMIENTO**
 
