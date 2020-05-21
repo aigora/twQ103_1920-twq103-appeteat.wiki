@@ -2,16 +2,20 @@
 
 https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/logo.png
 
+¿Te lo llevamos o vienes? Appeteat es un programa que te ofrece comida a domicilio o recogida en cualquier restaurante de tu ciudad, además de la posibilidad de hacer reservas en tus establecimientos favoritos.
+
 **A-DIAGRAMA DE FLUJO GENERAL**
 
 El diagrama de flujo muestra el funcionamiento general de nuestro programa.
-//insertar diagrama de flujo
+
+https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/_Diagrama%20de%20flujo%20Appeteat.jpeg
 
 **B-MENÚ PRINCIPAL**
 
-Una vez que el usuario halla iniciado sesión, le saldrán las 3 opciones que ofrece nuestra aplicación para que elija. 
+El usuario necesitará iniciar sesión para entrar en la aplicación con un nombre de usuario y una contraseña. 
+//
 
-https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/1.%20Foto%20opciones.jpg
+Una vez que el usuario halla iniciado sesión, le saldrán las 3 opciones que ofrece nuestra aplicación para que elija. 
 
 **C-FUNCIONAMIENTO**
 
