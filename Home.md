@@ -3,15 +3,25 @@
 ![](https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/logo.png)
 
 ¿Te lo llevamos o vienes? Appeteat es un programa que te ofrece comida a domicilio o recogida en cualquier restaurante de tu ciudad, además de la posibilidad de hacer reservas en tus establecimientos favoritos.
-##Índice presentación## 
 
-**A-DIAGRAMA DE FLUJO GENERAL**
+**Índice presentación** 
+  A.Diagrama de flujo general
+  B.Menú principal
+  C.Funcionamiento
+         -Opción: Recoger
+         -Opción: Reservar
+         -Opción: Llevar
+  D.Fin del programa
+
+
+
+**A- DIAGRAMA DE FLUJO GENERAL**
 
 El diagrama de flujo muestra el funcionamiento general de nuestro programa.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/Diagrama%20de%20flujo.jpeg)
 
-**B. MENÚ PRINCIPAL**
+**B- MENÚ PRINCIPAL**
 
 
 Lo primero que verá el usuario al entrar en nuestro programa es un banner con el nombre de la app el cual hemos añadido mediante una función. 
@@ -26,11 +36,11 @@ Una vez que el usuario halla iniciado sesión, le saldrán las 3 opciones que of
 
 ![](https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/1.%20Foto%20opciones.jpg)
 
-**C-FUNCIONAMIENTO**
+**C- FUNCIONAMIENTO**
 
 Funcionamiento del programa según la opción elegida por el usuario.
 
-**1-RECOGER**
+**1- RECOGER**
 
 Esta opción es para que el usuario recoja su pedido en el establecimiento.
 
@@ -54,7 +64,7 @@ Por último pide la hora a la que desea recoger su pedido. Las horas se han pedi
 
 Al finalizar le llega un mensaje al usuario recordando la hora a la que tiene que estar.
 
-**2-RESERVAR**
+**2- RESERVAR**
 
 En esta opción el usuario hace una reserva en uno de los restaurantes.
 
@@ -67,7 +77,7 @@ Finalmente, se le pregunta al usuario si la hora introducida es correcta. Si lo 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/8.%20Foto%20confirmacion%20hora.jpg)
 
-**3-LLEVAR**
+**3- LLEVAR**
 
 Esta opción ofrece al usuario el servicio de comida a domicilio.
 
@@ -84,6 +94,6 @@ Además, se confirma la dirección de entrega y aparece un mensaje recordando la
 
 ![](https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/9.%20Foto%20confirmacion%20direccion.jpg)
 
-**D-FIN DEL PROGRAMA**
+**D- FIN DEL PROGRAMA**
 
 Una vez el usuario halla completado el pedido o la reserva se finalizará en programa y aparecerá de nuevo el banner a través de la función `void banner()` .
