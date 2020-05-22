@@ -1,6 +1,6 @@
 **BIENVENIDO A APPETEAT**
 
-https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/logo.png
+![](https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/logo.png)
 
 ¿Te lo llevamos o vienes? Appeteat es un programa que te ofrece comida a domicilio o recogida en cualquier restaurante de tu ciudad, además de la posibilidad de hacer reservas en tus establecimientos favoritos.
 
