@@ -6,17 +6,17 @@
 
 **Índice presentación** 
 
-  A.Diagrama de flujo general
+  A. Diagrama de flujo general
 
-  B.Menú principal
+  B. Menú principal
 
-  C.Funcionamiento
+  C. Funcionamiento
 
         1. Opción: Recoger
         2. Opción: Reservar
         3. Opción: Llevar
 
-  D.Fin del programa
+  D. Fin del programa
 
 
 
