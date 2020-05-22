@@ -5,13 +5,21 @@
 ¿Te lo llevamos o vienes? Appeteat es un programa que te ofrece comida a domicilio o recogida en cualquier restaurante de tu ciudad, además de la posibilidad de hacer reservas en tus establecimientos favoritos.
 
 **Índice presentación** 
+
   A.Diagrama de flujo general
+
   B.Menú principal
+
   C.Funcionamiento
+
          -Opción: Recoger
+
          -Opción: Reservar
+
          -Opción: Llevar
+
   D.Fin del programa
+
 
 
 
