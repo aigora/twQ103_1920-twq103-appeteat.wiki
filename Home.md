@@ -11,10 +11,9 @@
   B.Menú principal
 
   C.Funcionamiento
-
-         -Opción: Recoger
-         -Opción: Reservar
-         -Opción: Llevar
+        -Opción: Recoger
+        -Opción: Reservar
+        -Opción: Llevar
 
   D.Fin del programa
 
