@@ -13,9 +13,7 @@
   C.Funcionamiento
 
          -Opción: Recoger
-
          -Opción: Reservar
-
          -Opción: Llevar
 
   D.Fin del programa
