@@ -11,6 +11,7 @@
   B.Menú principal
 
   C.Funcionamiento
+
         -Opción: Recoger
         -Opción: Reservar
         -Opción: Llevar
