@@ -1,4 +1,4 @@
-**BIENVENIDO A APPETEAT**
+**> BIENVENIDO A APPETEAT**
 
 ![](https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/logo.png)
 
@@ -10,7 +10,7 @@ El diagrama de flujo muestra el funcionamiento general de nuestro programa.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-appeteat/blob/master/images/Diagrama%20de%20flujo.jpeg)
 
-**B-MENÚ PRINCIPAL**
+**1. MENÚ PRINCIPAL**
 Lo primero que verá el usuario al entrar en nuestro programa es un banner con el nombre de la app el cual hemos añadido mediante una función. 
 
 `void banner()`
